@@ -39,7 +39,7 @@
         "https://gitlab.com/Vladgobelen/nsqcmap/-/raw/main/Fonts.zip"
       ],
       "description": "Шрифты для квестов",
-      "target_path": "",
+      "target_path": "Fonts/",
       "wrap_in_folder": false
     },
     "patch-ruRU-M.MPQ": {

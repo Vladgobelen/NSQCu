@@ -16,6 +16,14 @@
       "target_path": "Interface/AddOns/",
       "wrap_in_folder": true
     },
+    "ButtonPerfect": {
+      "links": [
+        "file:///home/diver/Скрипты/NSQCmap/ButtonPerfect.zip"
+      ],
+      "description": "Позволяет задать собственные названия для заклинаний.",
+      "target_path": "Interface/AddOns/",
+      "wrap_in_folder": true
+    },
     "WDM": {
       "links": [
         "https://hub.mos.ru/vladgobelen/nsqcmap/-/raw/main/WDM.zip",
